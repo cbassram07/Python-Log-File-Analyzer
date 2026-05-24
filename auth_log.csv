@@ -1,0 +1,12 @@
+timestamp,username,ip,event,status
+2026-02-09 09:01:12,seb,192.168.1.10,login,FAIL
+2026-02-09 09:01:40,seb,192.168.1.10,login,FAIL
+2026-02-09 09:02:05,seb,192.168.1.10,login,SUCCESS
+2026-02-09 09:10:10,alex,10.0.0.5,login,FAIL
+2026-02-09 09:10:40,alex,10.0.0.5,login,FAIL
+2026-02-09 09:11:05,alex,10.0.0.5,login,FAIL
+2026-02-09 09:15:15,maria,172.16.0.22,login,SUCCESS
+2026-02-09 09:16:30,admin,203.0.113.50,login,FAIL
+2026-02-09 09:17:02,admin,203.0.113.50,login,FAIL
+2026-02-09 09:17:45,admin,203.0.113.50,login,FAIL
+2026-02-09 09:18:10,admin,203.0.113.50,login,FAIL
